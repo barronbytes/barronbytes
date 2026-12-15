@@ -32,7 +32,7 @@ For 2027 I pledge to:
 @SCIP | Internship (remote) | 01/26 to 05/26
 
 **Frontend Developer (TypeScript)** | Establishing A11y Standards for Environmental Platform<br>
-@ProgramEarth | Internship (remote) | 08/25 to 12/15
+@ProgramEarth | Internship (remote) | 08/25 to 12/25
 
 **Mathematics Teacher** | Scaling Educational Outcomes with EdTech for 800+ Students<br>
 @ Fulton County Schools | Full-time (Atlanta, GA) | 08/22 to 12/25
